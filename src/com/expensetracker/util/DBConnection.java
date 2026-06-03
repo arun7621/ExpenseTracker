@@ -21,6 +21,12 @@ public class DBConnection {
         : "arun5209";
 
     static {
+        System.out.println("[DBConnection] Initializing connection parameters...");
+        System.out.println("[DBConnection] Env DB_URL: " + System.getenv("DB_URL"));
+        System.out.println("[DBConnection] Env DB_USER: " + System.getenv("DB_USER"));
+        System.out.println("[DBConnection] Env DB_PASSWORD length: " + (System.getenv("DB_PASSWORD") != null ? System.getenv("DB_PASSWORD").length() : "null"));
+        System.out.println("[DBConnection] Effective URL: " + URL);
+        System.out.println("[DBConnection] Effective USER: " + USER);
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
         } catch (ClassNotFoundException e) {
