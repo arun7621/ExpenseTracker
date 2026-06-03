@@ -27,7 +27,7 @@ public class DBConnection {
         if (mysqlHost != null && mysqlPort != null && mysqlDb != null) {
             // Running on Railway — build JDBC URL from Railway's native variables
             URL = "jdbc:mysql://" + mysqlHost + ":" + mysqlPort + "/" + mysqlDb
-                + "?sslMode=DISABLED&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+                + "?sslMode=PREFERRED&allowPublicKeyRetrieval=true&serverTimezone=UTC"
                 + "&connectTimeout=10000&socketTimeout=30000";
             USER = mysqlUser != null ? mysqlUser : "root";
             PASSWORD = mysqlPass != null ? mysqlPass : "";
